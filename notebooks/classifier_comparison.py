@@ -15,3 +15,4 @@ models = {
 }
 for n, m in compare(models, Xte, yte).items():
     print(f"{n}: {m}")
+# cross-validation
